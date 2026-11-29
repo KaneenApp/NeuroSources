@@ -463,9 +463,29 @@
     <desc>B Komachi takes the stage, with Ruby charming fans like the late Ai, but Kana lacks support as the crowd cheers for Memcho.</desc>
     <date>2026-11-30</date>
   </programme>
-  <programme channel="369848" start="20261130220000 +0700" stop="20261201000000 +0700">
+  <programme channel="369848" start="20261130220000 +0700" stop="20261130223000 +0700">
     <title lang="zh">FRUITS BASKET SEASON 2</title>
     <desc>Momiji invites Tohru and the Somas to the vacation house for a holiday, but Tohru has to finish her homework first.</desc>
     <date>2026-11-30</date>
+  </programme>
+  <programme channel="369848" start="20261130223000 +0700" stop="20261130230000 +0700">
+    <title lang="zh">FRUITS BASKET SEASON 2</title>
+    <desc>Tohru and the Somas take part in a watermelon splitting contest to celebrate the news of Hiro getting a little sibling.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="369848" start="20261130230000 +0700" stop="20261130233000 +0700">
+    <title lang="zh">BLACK CLOVER SEASON 2</title>
+    <desc>Asta and others join a training camp held by Crimson Lion. Mereoleona takes them to Ultime Volcano, a grand magic zone.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="369848" start="20261130233000 +0700" stop="20261201000000 +0700">
+    <title lang="zh">BLACK CLOVER SEASON 2</title>
+    <desc>To destroy the Eye of the Midnight Sun, Royal Knights is set up. A selection exam is held to choose suitable members.</desc>
+    <date>2026-11-30</date>
+  </programme>
+  <programme channel="369848" start="20261201000000 +0700" stop="20261202000000 +0700">
+    <title lang="zh">OSHI NO KO</title>
+    <desc>B-Komachi is set for Japan Idol Fest but must decide who will be the center, with Ruby and Memcho pushing for Kana, the best singer.</desc>
+    <date>2026-12-01</date>
   </programme>
 </tv>
