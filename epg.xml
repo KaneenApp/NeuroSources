@@ -1,2 +1,471 @@
 <?xml version='1.0' encoding='utf-8'?>
-<tv />
+<tv><channel id="369848">
+    <display-name lang="Singapore">Animax (HD)</display-name>
+    <icon src="" />
+  </channel>
+  <programme channel="369848" start="20261207000000 +0700" stop="20261207003000 +0700">
+    <title lang="zh">GRAND BLUE</title>
+    <desc>Iori and Kohei try bartending at the bar that Kotobuki works part-time at and end up creating some dangerous new drinks.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207003000 +0700" stop="20261207010000 +0700">
+    <title lang="zh">GRAND BLUE</title>
+    <desc>Iori tries to set up another mixer for his friends by using a game to get Chisa to introduce her friends to them.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207010000 +0700" stop="20261207013000 +0700">
+    <title lang="zh">KONOSUBA -GOD'S BLESSING ON THIS WONDERFUL WORLD!</title>
+    <desc>Kazuma accompanies Megumin as she practices her explosion magic on a seemingly abandoned castle. However, there is someone living there.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207013000 +0700" stop="20261207020000 +0700">
+    <title lang="zh">KONOSUBA -GOD'S BLESSING ON THIS WONDERFUL WORLD!</title>
+    <desc>Wanting to earn some money despite only hard quests being available, Aqua takes on a request to purify a lake filled with alligator monsters.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207020000 +0700" stop="20261207023000 +0700">
+    <title lang="zh">KONOSUBA -GOD'S BLESSING ON THIS WONDERFUL WORLD!</title>
+    <desc>Annoyed that Megumin had still been using his castle for explosion practice, Verdia summons an undead army but is quickly defeated by Megumin's magic.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207023000 +0700" stop="20261207030000 +0700">
+    <title lang="zh">RAGNA CRIMSON</title>
+    <desc>The battle between Ragna and Kamui finally ends and Ultimatia tries using her regained power to bring everyone back.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207030000 +0700" stop="20261207033000 +0700">
+    <title lang="zh">WIND BREAKER</title>
+    <desc>Sakura is enraged when Kotoha tells him he won't reach the top but he soon realises what she meant when trouble erupts.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207033000 +0700" stop="20261207040000 +0700">
+    <title lang="zh">WIND BREAKER</title>
+    <desc>Sakura meets clumsy Nirei at the cafe. On his way to school, he's puzzled by the friendly locals and encounters trouble.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207040000 +0700" stop="20261207043000 +0700">
+    <title lang="zh">WHY RAELIANA ENDED UP AT THE DUKE'S MANSION</title>
+    <desc>Noah offers Raeliana the monster he killed. Someone approaches Vivian when her hatred for Raeliana gets more intense.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207043000 +0700" stop="20261207050000 +0700">
+    <title lang="zh">WHY RAELIANA ENDED UP AT THE DUKE'S MANSION</title>
+    <desc>Raeliana rescues a bird in front of High Priest Heika, who says it is destined to die. They end up having an argument.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207050000 +0700" stop="20261207053000 +0700">
+    <title lang="zh">WITCH WATCH</title>
+    <desc>Morihito, a denim fanatic, vows to wash his jeans tomorrow, lecturing his housemates on denim care.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207053000 +0700" stop="20261207060000 +0700">
+    <title lang="zh">WITCH WATCH</title>
+    <desc>For Asunaro Festival, Nico's class runs a magical haunted café, and she is asked to help with the closing ceremony.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207060000 +0700" stop="20261207063000 +0700">
+    <title lang="zh">WHY RAELIANA ENDED UP AT THE DUKE'S MANSION</title>
+    <desc>Noah offers Raeliana the monster he killed. Someone approaches Vivian when her hatred for Raeliana gets more intense.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207063000 +0700" stop="20261207070000 +0700">
+    <title lang="zh">WHY RAELIANA ENDED UP AT THE DUKE'S MANSION</title>
+    <desc>Raeliana rescues a bird in front of High Priest Heika, who says it is destined to die. They end up having an argument.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207070000 +0700" stop="20261207073000 +0700">
+    <title lang="zh">WIND BREAKER</title>
+    <desc>Sakura is enraged when Kotoha tells him he won't reach the top but he soon realises what she meant when trouble erupts.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207073000 +0700" stop="20261207080000 +0700">
+    <title lang="zh">WIND BREAKER</title>
+    <desc>Sakura meets clumsy Nirei at the cafe. On his way to school, he's puzzled by the friendly locals and encounters trouble.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207080000 +0700" stop="20261207083000 +0700">
+    <title lang="zh">WITCH WATCH</title>
+    <desc>Morihito, a denim fanatic, vows to wash his jeans tomorrow, lecturing his housemates on denim care.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207083000 +0700" stop="20261207090000 +0700">
+    <title lang="zh">WITCH WATCH</title>
+    <desc>For Asunaro Festival, Nico's class runs a magical haunted café, and she is asked to help with the closing ceremony.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207090000 +0700" stop="20261207093000 +0700">
+    <title lang="zh">TEASING MASTER TAKAGI-SAN SEASON 3</title>
+    <desc>Nishikata invites Takagi-san to take a side trip after school. Will Nishikata win by chatting to distract Takagi-san?</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207093000 +0700" stop="20261207100000 +0700">
+    <title lang="zh">TEASING MASTER TAKAGI-SAN SEASON 3</title>
+    <desc>Nishikata and Takagi-san go to play a claw machine before going to the movies. Can Nishikata get a prize first?</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207100000 +0700" stop="20261207103000 +0700">
+    <title lang="zh">WHY RAELIANA ENDED UP AT THE DUKE'S MANSION</title>
+    <desc>Noah offers Raeliana the monster he killed. Someone approaches Vivian when her hatred for Raeliana gets more intense.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207103000 +0700" stop="20261207110000 +0700">
+    <title lang="zh">WHY RAELIANA ENDED UP AT THE DUKE'S MANSION</title>
+    <desc>Raeliana rescues a bird in front of High Priest Heika, who says it is destined to die. They end up having an argument.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207110000 +0700" stop="20261207113000 +0700">
+    <title lang="zh">WIND BREAKER</title>
+    <desc>Sakura is enraged when Kotoha tells him he won't reach the top but he soon realises what she meant when trouble erupts.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207113000 +0700" stop="20261207120000 +0700">
+    <title lang="zh">WIND BREAKER</title>
+    <desc>Sakura meets clumsy Nirei at the cafe. On his way to school, he's puzzled by the friendly locals and encounters trouble.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207120000 +0700" stop="20261207123000 +0700">
+    <title lang="zh">WITCH WATCH</title>
+    <desc>Morihito, a denim fanatic, vows to wash his jeans tomorrow, lecturing his housemates on denim care.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207123000 +0700" stop="20261207130000 +0700">
+    <title lang="zh">WITCH WATCH</title>
+    <desc>For Asunaro Festival, Nico's class runs a magical haunted café, and she is asked to help with the closing ceremony.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207130000 +0700" stop="20261207133000 +0700">
+    <title lang="zh">TEASING MASTER TAKAGI-SAN SEASON 3</title>
+    <desc>Nishikata invites Takagi-san to take a side trip after school. Will Nishikata win by chatting to distract Takagi-san?</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207133000 +0700" stop="20261207140000 +0700">
+    <title lang="zh">TEASING MASTER TAKAGI-SAN SEASON 3</title>
+    <desc>Nishikata and Takagi-san go to play a claw machine before going to the movies. Can Nishikata get a prize first?</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207140000 +0700" stop="20261207143000 +0700">
+    <title lang="zh">WHY RAELIANA ENDED UP AT THE DUKE'S MANSION</title>
+    <desc>Noah offers Raeliana the monster he killed. Someone approaches Vivian when her hatred for Raeliana gets more intense.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207143000 +0700" stop="20261207150000 +0700">
+    <title lang="zh">WHY RAELIANA ENDED UP AT THE DUKE'S MANSION</title>
+    <desc>Raeliana rescues a bird in front of High Priest Heika, who says it is destined to die. They end up having an argument.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207150000 +0700" stop="20261207153000 +0700">
+    <title lang="zh">WITCH WATCH</title>
+    <desc>Morihito, a denim fanatic, vows to wash his jeans tomorrow, lecturing his housemates on denim care.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207153000 +0700" stop="20261207160000 +0700">
+    <title lang="zh">WITCH WATCH</title>
+    <desc>For Asunaro Festival, Nico's class runs a magical haunted café, and she is asked to help with the closing ceremony.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207160000 +0700" stop="20261207163000 +0700">
+    <title lang="zh">TEASING MASTER TAKAGI-SAN SEASON 3</title>
+    <desc>Nishikata invites Takagi-san to take a side trip after school. Will Nishikata win by chatting to distract Takagi-san?</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207163000 +0700" stop="20261207170000 +0700">
+    <title lang="zh">TEASING MASTER TAKAGI-SAN SEASON 3</title>
+    <desc>Nishikata and Takagi-san go to play a claw machine before going to the movies. Can Nishikata get a prize first?</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207170000 +0700" stop="20261207173000 +0700">
+    <title lang="zh">WITCH WATCH</title>
+    <desc>For Asunaro Festival, Nico's class runs a magical haunted café, and she is asked to help with the closing ceremony.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207173000 +0700" stop="20261207180000 +0700">
+    <title lang="zh">THE FOOLISH ANGEL DANCES WITH THE DEVIL</title>
+    <desc>Demon Akutsu Masatora seeks a savior for the underworld and believes Lily Amane might be the one.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207180000 +0700" stop="20261207183000 +0700">
+    <title lang="zh">BLACK CLOVER SEASON 2</title>
+    <desc>The members of Black Bulls are working hard to advance to the second round. Magna forms team a with Kirsch and Sol.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207183000 +0700" stop="20261207190000 +0700">
+    <title lang="zh">BLACK CLOVER SEASON 2</title>
+    <desc>Members of the Black Bulls show their skills in the selection of Royal Knights. In match 5, I team's X is missing.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207190000 +0700" stop="20261207193000 +0700">
+    <title lang="zh">FRUITS BASKET SEASON 2</title>
+    <desc>Mayuko recalls her past connection with the Soma family when Shigure and Hatori visit her family's bookstore.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207193000 +0700" stop="20261207200000 +0700">
+    <title lang="zh">FRUITS BASKET SEASON 2</title>
+    <desc>It is the new school year, and it seems like Yuki has gotten a new nickname from his fellow student council members.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207200000 +0700" stop="20261207203000 +0700">
+    <title lang="zh">BLACK CLOVER SEASON 2</title>
+    <desc>The members of Black Bulls are working hard to advance to the second round. Magna forms team a with Kirsch and Sol.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207203000 +0700" stop="20261207210000 +0700">
+    <title lang="zh">BLACK CLOVER SEASON 2</title>
+    <desc>Members of the Black Bulls show their skills in the selection of Royal Knights. In match 5, I team's X is missing.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207210000 +0700" stop="20261207213000 +0700">
+    <title lang="zh">OSHI NO KO Season 2</title>
+    <desc>Thanks to Akane, Aqua watches Tokyo BLADE's stage play, confirming GOA's talent and inspiring him to take action!</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207213000 +0700" stop="20261207220000 +0700">
+    <title lang="zh">OSHI NO KO Season 2</title>
+    <desc>After seeing GOA's play, Abiko recognizes his talent but sets a condition for his next script. As it's completed, Aqua faces a new trial...!</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207220000 +0700" stop="20261207223000 +0700">
+    <title lang="zh">FRUITS BASKET SEASON 2</title>
+    <desc>Mayuko recalls her past connection with the Soma family when Shigure and Hatori visit her family's bookstore.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207223000 +0700" stop="20261207230000 +0700">
+    <title lang="zh">FRUITS BASKET SEASON 2</title>
+    <desc>It is the new school year, and it seems like Yuki has gotten a new nickname from his fellow student council members.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207230000 +0700" stop="20261207233000 +0700">
+    <title lang="zh">BLACK CLOVER SEASON 2</title>
+    <desc>The members of Black Bulls are working hard to advance to the second round. Magna forms team a with Kirsch and Sol.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261207233000 +0700" stop="20261208000000 +0700">
+    <title lang="zh">BLACK CLOVER SEASON 2</title>
+    <desc>Members of the Black Bulls show their skills in the selection of Royal Knights. In match 5, I team's X is missing.</desc>
+    <date>2026-12-07</date>
+  </programme>
+  <programme channel="369848" start="20261208000000 +0700" stop="20261208003000 +0700">
+    <title lang="zh">OSHI NO KO Season 2</title>
+    <desc>Thanks to Akane, Aqua watches Tokyo BLADE's stage play, confirming GOA's talent and inspiring him to take action!</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208003000 +0700" stop="20261208010000 +0700">
+    <title lang="zh">OSHI NO KO Season 2</title>
+    <desc>After seeing GOA's play, Abiko recognizes his talent but sets a condition for his next script. As it's completed, Aqua faces a new trial...!</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208010000 +0700" stop="20261208013000 +0700">
+    <title lang="zh">WITCH WATCH</title>
+    <desc>For Asunaro Festival, Nico's class runs a magical haunted café, and she is asked to help with the closing ceremony.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208013000 +0700" stop="20261208020000 +0700">
+    <title lang="zh">THE FOOLISH ANGEL DANCES WITH THE DEVIL</title>
+    <desc>Demon Akutsu Masatora seeks a savior for the underworld and believes Lily Amane might be the one.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208020000 +0700" stop="20261208023000 +0700">
+    <title lang="zh">FRUITS BASKET SEASON 2</title>
+    <desc>Mayuko recalls her past connection with the Soma family when Shigure and Hatori visit her family's bookstore.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208023000 +0700" stop="20261208030000 +0700">
+    <title lang="zh">FRUITS BASKET SEASON 2</title>
+    <desc>It is the new school year, and it seems like Yuki has gotten a new nickname from his fellow student council members.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208030000 +0700" stop="20261208033000 +0700">
+    <title lang="zh">BLACK CLOVER SEASON 2</title>
+    <desc>The members of Black Bulls are working hard to advance to the second round. Magna forms team a with Kirsch and Sol.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208033000 +0700" stop="20261208040000 +0700">
+    <title lang="zh">BLACK CLOVER SEASON 2</title>
+    <desc>Members of the Black Bulls show their skills in the selection of Royal Knights. In match 5, I team's X is missing.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208040000 +0700" stop="20261208043000 +0700">
+    <title lang="zh">OSHI NO KO Season 2</title>
+    <desc>Thanks to Akane, Aqua watches Tokyo BLADE's stage play, confirming GOA's talent and inspiring him to take action!</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208043000 +0700" stop="20261208050000 +0700">
+    <title lang="zh">OSHI NO KO Season 2</title>
+    <desc>After seeing GOA's play, Abiko recognizes his talent but sets a condition for his next script. As it's completed, Aqua faces a new trial...!</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208050000 +0700" stop="20261208053000 +0700">
+    <title lang="zh">WITCH WATCH</title>
+    <desc>For Asunaro Festival, Nico's class runs a magical haunted café, and she is asked to help with the closing ceremony.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208053000 +0700" stop="20261208060000 +0700">
+    <title lang="zh">THE FOOLISH ANGEL DANCES WITH THE DEVIL</title>
+    <desc>Demon Akutsu Masatora seeks a savior for the underworld and believes Lily Amane might be the one.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208060000 +0700" stop="20261208063000 +0700">
+    <title lang="zh">BLACK CLOVER SEASON 2</title>
+    <desc>The members of Black Bulls are working hard to advance to the second round. Magna forms team a with Kirsch and Sol.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208063000 +0700" stop="20261208070000 +0700">
+    <title lang="zh">BLACK CLOVER SEASON 2</title>
+    <desc>Members of the Black Bulls show their skills in the selection of Royal Knights. In match 5, I team's X is missing.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208070000 +0700" stop="20261208073000 +0700">
+    <title lang="zh">FRUITS BASKET SEASON 2</title>
+    <desc>Mayuko recalls her past connection with the Soma family when Shigure and Hatori visit her family's bookstore.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208073000 +0700" stop="20261208080000 +0700">
+    <title lang="zh">FRUITS BASKET SEASON 2</title>
+    <desc>It is the new school year, and it seems like Yuki has gotten a new nickname from his fellow student council members.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208080000 +0700" stop="20261208083000 +0700">
+    <title lang="zh">WITCH WATCH</title>
+    <desc>For Asunaro Festival, Nico's class runs a magical haunted café, and she is asked to help with the closing ceremony.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208083000 +0700" stop="20261208090000 +0700">
+    <title lang="zh">THE FOOLISH ANGEL DANCES WITH THE DEVIL</title>
+    <desc>Demon Akutsu Masatora seeks a savior for the underworld and believes Lily Amane might be the one.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208090000 +0700" stop="20261208093000 +0700">
+    <title lang="zh">OSHI NO KO Season 2</title>
+    <desc>Thanks to Akane, Aqua watches Tokyo BLADE's stage play, confirming GOA's talent and inspiring him to take action!</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208093000 +0700" stop="20261208100000 +0700">
+    <title lang="zh">OSHI NO KO Season 2</title>
+    <desc>After seeing GOA's play, Abiko recognizes his talent but sets a condition for his next script. As it's completed, Aqua faces a new trial...!</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208100000 +0700" stop="20261208103000 +0700">
+    <title lang="zh">BLACK CLOVER SEASON 2</title>
+    <desc>The members of Black Bulls are working hard to advance to the second round. Magna forms team a with Kirsch and Sol.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208103000 +0700" stop="20261208110000 +0700">
+    <title lang="zh">BLACK CLOVER SEASON 2</title>
+    <desc>Members of the Black Bulls show their skills in the selection of Royal Knights. In match 5, I team's X is missing.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208110000 +0700" stop="20261208113000 +0700">
+    <title lang="zh">FRUITS BASKET SEASON 2</title>
+    <desc>Mayuko recalls her past connection with the Soma family when Shigure and Hatori visit her family's bookstore.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208113000 +0700" stop="20261208120000 +0700">
+    <title lang="zh">FRUITS BASKET SEASON 2</title>
+    <desc>It is the new school year, and it seems like Yuki has gotten a new nickname from his fellow student council members.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208120000 +0700" stop="20261208123000 +0700">
+    <title lang="zh">WITCH WATCH</title>
+    <desc>For Asunaro Festival, Nico's class runs a magical haunted café, and she is asked to help with the closing ceremony.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208123000 +0700" stop="20261208130000 +0700">
+    <title lang="zh">THE FOOLISH ANGEL DANCES WITH THE DEVIL</title>
+    <desc>Demon Akutsu Masatora seeks a savior for the underworld and believes Lily Amane might be the one.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208130000 +0700" stop="20261208133000 +0700">
+    <title lang="zh">OSHI NO KO Season 2</title>
+    <desc>Thanks to Akane, Aqua watches Tokyo BLADE's stage play, confirming GOA's talent and inspiring him to take action!</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208133000 +0700" stop="20261208140000 +0700">
+    <title lang="zh">OSHI NO KO Season 2</title>
+    <desc>After seeing GOA's play, Abiko recognizes his talent but sets a condition for his next script. As it's completed, Aqua faces a new trial...!</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208140000 +0700" stop="20261208143000 +0700">
+    <title lang="zh">BLACK CLOVER SEASON 2</title>
+    <desc>The members of Black Bulls are working hard to advance to the second round. Magna forms team a with Kirsch and Sol.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208143000 +0700" stop="20261208150000 +0700">
+    <title lang="zh">BLACK CLOVER SEASON 2</title>
+    <desc>Members of the Black Bulls show their skills in the selection of Royal Knights. In match 5, I team's X is missing.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208150000 +0700" stop="20261208153000 +0700">
+    <title lang="zh">WITCH WATCH</title>
+    <desc>For Asunaro Festival, Nico's class runs a magical haunted café, and she is asked to help with the closing ceremony.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208153000 +0700" stop="20261208160000 +0700">
+    <title lang="zh">THE FOOLISH ANGEL DANCES WITH THE DEVIL</title>
+    <desc>Demon Akutsu Masatora seeks a savior for the underworld and believes Lily Amane might be the one.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208160000 +0700" stop="20261208163000 +0700">
+    <title lang="zh">OSHI NO KO Season 2</title>
+    <desc>Thanks to Akane, Aqua watches Tokyo BLADE's stage play, confirming GOA's talent and inspiring him to take action!</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208163000 +0700" stop="20261208170000 +0700">
+    <title lang="zh">OSHI NO KO Season 2</title>
+    <desc>After seeing GOA's play, Abiko recognizes his talent but sets a condition for his next script. As it's completed, Aqua faces a new trial...!</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208170000 +0700" stop="20261208173000 +0700">
+    <title lang="zh">THE FOOLISH ANGEL DANCES WITH THE DEVIL</title>
+    <desc>Demon Akutsu Masatora seeks a savior for the underworld and believes Lily Amane might be the one.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208173000 +0700" stop="20261208180000 +0700">
+    <title lang="zh">THE FOOLISH ANGEL DANCES WITH THE DEVIL</title>
+    <desc>Lily subjugates Akutsu, who refuses to hunt demons. She activates his collar, making his body move against his will.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208180000 +0700" stop="20261208183000 +0700">
+    <title lang="zh">BLACK CLOVER SEASON 2</title>
+    <desc>Members of the Black Bulls show their skills in the selection of Royal Knights. In match 5, I team's X is missing.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208183000 +0700" stop="20261208190000 +0700">
+    <title lang="zh">BLACK CLOVER SEASON 2</title>
+    <desc>Luck teams up with Klaus and Puli Angel. Although he's worried about his teammates, they play nice teamwork.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208190000 +0700" stop="20261208193000 +0700">
+    <title lang="zh">FRUITS BASKET SEASON 2</title>
+    <desc>The parent-teacher conference is coming up, but with Tohru's grandfather unable to attend, Shigure steps in to help.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208193000 +0700" stop="20261208200000 +0700">
+    <title lang="zh">FRUITS BASKET SEASON 2</title>
+    <desc>Tohru hopes to work after graduation, but everyone is worried that she is bearing too much burden by herself.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208200000 +0700" stop="20261208203000 +0700">
+    <title lang="zh">BLACK CLOVER SEASON 2</title>
+    <desc>Members of the Black Bulls show their skills in the selection of Royal Knights. In match 5, I team's X is missing.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208203000 +0700" stop="20261208210000 +0700">
+    <title lang="zh">BLACK CLOVER SEASON 2</title>
+    <desc>Luck teams up with Klaus and Puli Angel. Although he's worried about his teammates, they play nice teamwork.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208210000 +0700" stop="20261208213000 +0700">
+    <title lang="zh">OSHI NO KO Season 2</title>
+    <desc>Why does Aqua, who claims to have no talent, persist in acting? Akane hears his true feelings and makes a bold request.</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208213000 +0700" stop="20261208220000 +0700">
+    <title lang="zh">OSHI NO KO Season 2</title>
+    <desc>Aiyu feels inadequate among Tokyo Blade's cast. Regretting Sweet Today, he trains hard, but Aqua's secret technique is...?!</desc>
+    <date>2026-12-08</date>
+  </programme>
+  <programme channel="369848" start="20261208220000 +0700" stop="20261209000000 +0700">
+    <title lang="zh">FRUITS BASKET SEASON 2</title>
+    <desc>The parent-teacher conference is coming up, but with Tohru's grandfather unable to attend, Shigure steps in to help.</desc>
+    <date>2026-12-08</date>
+  </programme>
+</tv>
